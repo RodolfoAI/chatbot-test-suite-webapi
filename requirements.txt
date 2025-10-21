@@ -1,0 +1,11 @@
+transformers==4.57.1
+uvicorn==0.38.0
+fastapi==0.119.1
+torch==2.8.0
+sentence-transformers==5.1.1
+protobuf==6.33.0
+tiktoken==0.12.0
+sentencepiece==0.2.1
+accelerate==1.11.0
+bitsandbytes==0.48.1
+xformers==0.0.32.post2
